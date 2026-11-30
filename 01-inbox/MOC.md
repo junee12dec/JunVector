@@ -66,3 +66,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[lightrag-knowledge-graph-vector-dual-retrieval-rag|LightRAG — 지식 그래프와 벡터를 함께 검색해 여러 문서에 걸친 질문에 답하는 RAG 서버 (EMNLP 2025, MIT)]] — 2026-11-29
 - [[multi-model-ai-acceptance-criteria-validation-requirements|AI가 쓴 요구사항 명세는 코드보다 더 철저히 검증해야 한다 — RAG + 여러 모델 교차 생성 + 사람 검토로 인수 기준을 만드는 프로토타입 (VeriFAI 2026)]] — 2026-11-30
 - [[rsrc-research-sources-cli-skill-x-reddit-hn-for-agents|rsrc (research-sources) — API 키 없이 AI 에이전트가 X·Reddit·Hacker News·YouTube 등 웹 검색이 놓치는 7개 사이트를 읽게 하는 CLI + 스킬 (MIT)]] — 2026-11-30
+- [[heelo-agent-native-primitives-mcp-last-mile|HEELO — 검증된 '에이전트 기본 부품'을 MCP로 끼워 넣어 실무 과제 46개 중 9개만 풀던 Claude·GPT를 39개·35개로 올린 하네스 엔지니어링 (arXiv 2611.07461)]] — 2026-11-30
