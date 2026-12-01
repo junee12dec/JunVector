@@ -2,13 +2,14 @@
 title: "A Visual Guide to Agent Harnesses — Pi·OpenCode·Hermes·OpenClaw가 같은 ReAct 루프 위에서 메모리와 도구 설계로 갈라지는 방식 (Maarten Grootendorst)"
 date: 2026-12-01
 tags: [ai/agent, ai/research, learning/resources]
-description: "30개 이상의 시각 자료로 에이전트 하네스를 해설한 가이드. 같은 ReAct 루프를 쓰면서도 Pi(최소·커스터마이징), OpenCode(클라이언트-서버·DB 세션), Hermes(자가 개선), OpenClaw(상시 가동·올인원)가 메모리, 도구, 멀티 에이전트, 인터페이스에서 다르게 설계한 점을 비교한다. 원문은 읽지 못해 소개 글과 첨부 이미지 기준이다."
+description: "30개 이상의 시각 자료로 에이전트 하네스를 해설한 가이드. 같은 ReAct 루프를 쓰면서도 Pi(최소·커스터마이징), OpenCode(클라이언트-서버·DB 세션), Hermes(자가 개선), OpenClaw(상시 가동·올인원)가 메모리, 도구, 멀티 에이전트, 인터페이스에서 다르게 설계한 점을 비교한다. 2026-12-01에 원문 전문을 읽어 정정했고, 상세 분석은 별도 보고서에 있다."
 source: "https://www.threads.com/@feelfree_ai/post/DgZohrtElVa"
 ---
 
 # A Visual Guide to Agent Harnesses
 
-- 원문: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses (뉴스레터, 전문 공개). **이 환경의 네트워크 정책에 막혀 읽지 못했다.**
+- 원문: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses (뉴스레터, 2026-11-30). **2026-12-01에 전문을 읽었다. 부품별 분석과 madi 업그레이드 후보는 [[agent-harness-architecture-report-madi-upgrade|보고서]]에 있다.**
+- **정정**: 아래 "표지 이미지에서 읽은 것"의 도구 개수(OpenCode 약 12, Hermes 약 51, OpenClaw 약 67)는 이미지 글자를 잘못 읽었을 수 있다. 원문은 Hermes 도구 50개 초과(기본 21개), OpenClaw 핵심 도구 7개, Pi 기본 4개라고 쓴다. OpenCode의 도구 수는 본문에 없다. 저자 소속(딥마인드)과 책 확장판이라는 글의 소개도 원문 본문에서는 확인되지 않았고, 책 *An Illustrated Guide to AI Agents*(Jay Alammar 공저로 보이는 "my co-author and I")를 언급한다.
 - 소개 글: @feelfree_ai (Threads, 2026-12-01). 첨부 이미지는 가이드의 표지 콜라주다.
 - 글의 소개(글쓴이 주장이며 직접 확인하지 못했다): Maarten Grootendorst(딥마인드 소속이라고 소개)가 Jay Alammar와 쓴 AI 에이전트 도서의 확장판으로 시각 자료가 30개 이상이다.
 
@@ -51,4 +52,4 @@ source: "https://www.threads.com/@feelfree_ai/post/DgZohrtElVa"
 
 ## 참고
 
-- 원문 호스트(newsletter.maartengrootendorst.com)를 허용하면 본문을 읽고 이 노트를 보강할 수 있다.
+- 원문 본문 기준 정리는 [[agent-harness-architecture-report-madi-upgrade|에이전트 하네스 아키텍처 보고서]]를 본다.
