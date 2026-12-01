@@ -68,3 +68,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[rsrc-research-sources-cli-skill-x-reddit-hn-for-agents|rsrc (research-sources) — API 키 없이 AI 에이전트가 X·Reddit·Hacker News·YouTube 등 웹 검색이 놓치는 7개 사이트를 읽게 하는 CLI + 스킬 (MIT)]] — 2026-11-30
 - [[heelo-agent-native-primitives-mcp-last-mile|HEELO — 검증된 '에이전트 기본 부품'을 MCP로 끼워 넣어 실무 과제 46개 중 9개만 풀던 Claude·GPT를 39개·35개로 올린 하네스 엔지니어링 (arXiv 2611.07461)]] — 2026-11-30
 - [[visual-guide-to-agent-harnesses-pi-opencode-hermes-openclaw|A Visual Guide to Agent Harnesses — Pi·OpenCode·Hermes·OpenClaw가 같은 ReAct 루프 위에서 메모리와 도구 설계로 갈라지는 방식 (Maarten Grootendorst)]] — 2026-12-01
+- [[pickle-office-ai-assistants-shared-office-firebase|피클 사무실 — 피클(AI 비서 앱) 사용자들이 각자 비서를 한 사무실에 불러 일을 맡기고 대신 토론시키는 웹페이지, 내 구글 파이어베이스 무료 요금제에 비서가 직접 지어 준다 (MIT)]] — 2026-12-01
