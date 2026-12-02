@@ -2,15 +2,15 @@
 title: "온톨로지로 AI 에이전트의 신뢰성을 높이는 법 — LLM(확률)과 온톨로지(논리 규칙)를 결합한 뉴로심볼릭 가드레일 (UC 버클리 Frank Coyle 강연 요약)"
 date: 2026-12-02
 tags: [ai/agent, ai/rag, learning/resources]
-description: "LLM 에이전트는 확률적이라 중복 환불 같은 오류가 나기 쉽고 프롬프트만으로는 부족하다. 온톨로지(엔터티·관계·제약)를 논리적 가드레일로 두고, 도구 호출 결과를 Pydantic 타입 검증 후 온톨로지 기반 검증기로 한 번 더 판단한 뒤 실행하게 하는 구조를 설명하는 강연의 요약이다. 영상은 읽지 못했고 소개 글 요약만 담았다."
+description: "LLM 에이전트는 확률적이라 중복 환불 같은 오류가 나기 쉽고 프롬프트만으로는 부족하다. 온톨로지(엔터티·관계·제약)를 논리적 가드레일로 두고, 도구 호출 결과를 Pydantic 타입 검증 후 온톨로지 기반 검증기로 한 번 더 판단한 뒤 실행하게 하는 구조를 설명하는 강연의 요약이다. 영상 자막은 읽지 못했고 소개 글 요약과 영상 메타데이터만 담았다."
 source: "https://www.threads.com/@hyeyum_people/post/DgbqdnkE4vx"
 ---
 
 # 온톨로지로 에이전트를 안전하게 — 뉴로심볼릭 가드레일
 
 - 소개 글: @hyeyum_people (Threads, 2026-12-02) + 작성자 댓글 1개. 글쓴이가 영상 내용을 요약한 것이다.
-- 영상: https://www.youtube.com/watch?v=Sir59K8ZDPU (글이 말하길 UC 버클리의 교육자 Frank Coyle의 강연)
-- **영상과 자막은 읽지 못했다.** YouTube가 이 환경의 네트워크 정책에 막혀 있다. 아래는 모두 소개 글의 요약이고, 강연자와 소속, 세부 내용은 확인하지 못했다.
+- 영상: https://www.youtube.com/watch?v=Sir59K8ZDPU — 제목 "Why Agentic Systems Need Ontologies — Frank Coyle, UC Berkeley", 채널 AI Engineer (YouTube oEmbed로 확인, 2026-12-02). 글이 말한 강연자·소속이 영상 제목과 일치한다.
+- **자막은 읽지 못했다.** YouTube 호스트를 허용했지만 YouTube가 이 환경(클라우드 IP)의 요청을 "봇 확인 필요"로 막아 자막 추출이 거부됐다. 아래는 모두 소개 글의 요약이고, 강연 세부 내용은 확인하지 못했다.
 
 ## 요약 (글 그대로 정리)
 
@@ -43,4 +43,4 @@ LLM이 도구 호출을 제안 → Pydantic 타입 검증 → 온톨로지 검�
 
 ## 참고
 
-- 영상을 직접 볼 수 있게 되면 이 노트를 보강한다. YouTube 호스트를 허용하면 자막을 읽고 보강할 수 있다.
+- 영상 자막을 받아 오면 이 노트를 보강한다. 클라우드 환경에서는 YouTube가 막으므로, 자막 텍스트를 직접 붙여 넣어 주면 반영할 수 있다.
