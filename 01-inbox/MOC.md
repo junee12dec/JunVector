@@ -73,3 +73,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[ontology-neurosymbolic-guardrails-ai-agent-reliability-berkeley-talk|온톨로지로 AI 에이전트의 신뢰성을 높이는 법 — LLM(확률)과 온톨로지(논리 규칙)를 결합한 뉴로심볼릭 가드레일 (UC 버클리 Frank Coyle 강연 요약)]] — 2026-12-02
 - [[artifact-driven-development-4-patterns-claude-codex-gemini|아티팩트 주도 개발 — 4가지 패턴으로 Claude Code·Codex·Gemini를 같은 방식으로 쓰기]] — 2026-12-03
 - [[free-ai-photo-image-tools-5-posewear-snapotter-localai-swarmui-lora-scripts|무료 AI 사진·그림 도구 5개 — PoseWear·SnapOtter·LocalAI·SwarmUI·lora-scripts]] — 2026-12-03
+- [[sodam-o-brain-local-ai-memory-claude-code-codex|SoDam O-Brain — Claude Code·Codex 대화에서 결정을 자동 저장하는 완전 로컬 기억 도구]] — 2026-12-03
