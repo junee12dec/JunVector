@@ -71,3 +71,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[pickle-office-ai-assistants-shared-office-firebase|피클 사무실 — 피클(AI 비서 앱) 사용자들이 각자 비서를 한 사무실에 불러 일을 맡기고 대신 토론시키는 웹페이지, 내 구글 파이어베이스 무료 요금제에 비서가 직접 지어 준다 (MIT)]] — 2026-12-01
 - [[agent-harness-architecture-report-madi-upgrade|에이전트 하네스 아키텍처 보고서 — Pi·OpenCode·Hermes·OpenClaw의 설계를 부품별로 읽고 madi 업그레이드 후보를 뽑는다]] — 2026-12-01
 - [[ontology-neurosymbolic-guardrails-ai-agent-reliability-berkeley-talk|온톨로지로 AI 에이전트의 신뢰성을 높이는 법 — LLM(확률)과 온톨로지(논리 규칙)를 결합한 뉴로심볼릭 가드레일 (UC 버클리 Frank Coyle 강연 요약)]] — 2026-12-02
+- [[artifact-driven-development-4-patterns-claude-codex-gemini|아티팩트 주도 개발 — 4가지 패턴으로 Claude Code·Codex·Gemini를 같은 방식으로 쓰기]] — 2026-12-03
