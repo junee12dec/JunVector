@@ -74,3 +74,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[artifact-driven-development-4-patterns-claude-codex-gemini|아티팩트 주도 개발 — 4가지 패턴으로 Claude Code·Codex·Gemini를 같은 방식으로 쓰기]] — 2026-12-03
 - [[free-ai-photo-image-tools-5-posewear-snapotter-localai-swarmui-lora-scripts|무료 AI 사진·그림 도구 5개 — PoseWear·SnapOtter·LocalAI·SwarmUI·lora-scripts]] — 2026-12-03
 - [[sodam-o-brain-local-ai-memory-claude-code-codex|SoDam O-Brain — Claude Code·Codex 대화에서 결정을 자동 저장하는 완전 로컬 기억 도구]] — 2026-12-03
+- [[poteto-12-terms-learn-words-to-ask-ui-game-feel-concurrency|새로운 단어를 배워라 — 상상할 수 있는 것만 요구할 수 있다 (@poteto의 용어 12개)]] — 2026-12-03
