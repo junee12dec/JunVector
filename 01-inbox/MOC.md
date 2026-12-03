@@ -75,3 +75,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[free-ai-photo-image-tools-5-posewear-snapotter-localai-swarmui-lora-scripts|무료 AI 사진·그림 도구 5개 — PoseWear·SnapOtter·LocalAI·SwarmUI·lora-scripts]] — 2026-12-03
 - [[sodam-o-brain-local-ai-memory-claude-code-codex|SoDam O-Brain — Claude Code·Codex 대화에서 결정을 자동 저장하는 완전 로컬 기억 도구]] — 2026-12-03
 - [[poteto-12-terms-learn-words-to-ask-ui-game-feel-concurrency|새로운 단어를 배워라 — 상상할 수 있는 것만 요구할 수 있다 (@poteto의 용어 12개)]] — 2026-12-03
+- [[wef-future-of-jobs-report-2027-core-skills-2032-natan-mohart|WEF 일자리의 미래 보고서 2027 — 2032년 핵심 역량 지도와 성장 1~10위 (Natan Mohart 인포그래픽)]] — 2026-12-03
