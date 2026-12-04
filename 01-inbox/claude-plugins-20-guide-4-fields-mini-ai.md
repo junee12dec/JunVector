@@ -56,5 +56,5 @@ source: "https://www.instagram.com/p/DgSNesZzCM7/"
 
 ## 메모
 
-- 20개 중 9개는 볼트에 전용 노트가 있고, **전용 노트가 없는 것**은 social-media-skills, marketingskills, claude-blog, Founder Skill, Ponytail, Karpathy Skills다. 저장소를 확인하지 못해 이번에는 이름과 한 줄 소개만 남긴다
+- 위 "볼트" 칸은 해당 이름이 나오는 노트다(전용 노트도, 모음 글 속 언급도 섞여 있다). **볼트에 이름이 전혀 없는 것**은 social-media-skills, marketingskills, claude-blog, Founder Skill, Ponytail, Karpathy Skills다. 저장소를 확인하지 못해 이번에는 이름과 한 줄 소개만 남긴다
 - 선택 방법 자체("분야별로 하나만")는 [[claude-24-installs-plugins-skills-mcp-curated]]와 같은 큐레이션 계열이다
