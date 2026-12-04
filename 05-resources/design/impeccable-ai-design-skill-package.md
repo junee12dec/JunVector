@@ -49,3 +49,17 @@ GitHub: https://github.com/pbakaus/impeccable
 ## 왜 유용한가
 
 AI 코딩 도구를 쓰면서 결과물의 시각적 완성도가 아쉬웠다면, 매번 프롬프트로 설명하는 대신 이 스킬을 한 번 설치해두면 된다. 디자인 어휘와 판단 기준을 AI에게 미리 알려주는 구조다.
+
+---
+
+## "Figma 대신 Claude에 던질 디자인 스킬 5종" (2026-12-03 추가)
+
+출처: [Threads @hyup_oh, 2026-12-02](https://www.threads.com/share/_pUHW9GYN). 본문은 "피그마를 지우고 클로드에게 이걸 던지라"는 말과 링크 5개가 전부이며, 설명은 없다.
+
+1. Uizze (start here) — uizze.com. 이 세션에서 응답이 없어 무엇인지 확인하지 못했다
+2. Anthropic Frontend Design — github.com/anthropics/skills
+3. Impeccable — impeccable.style (이 노트)
+4. Hallmark — github.com/Nutlope/hallmark → [[hallmark-ai-web-design-skill-anti-pattern]]
+5. Stageshow — github.com/benjitaylor/skills → [[stageshow-faux-product-ui-agent-skill]]
+
+Hallmark와 Stageshow 저장소는 이번에 읽지 못했고, 위 두 노트의 내용을 따른다.

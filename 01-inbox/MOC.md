@@ -38,3 +38,45 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[claude-code-docs-5-essential-pages|Claude Code 공식 문서, 이 5쪽만 저장해 두기 — 빠른 시작·모범 사례·대화 모드·비용 관리·문제 해결]] — 2026-11-20
 - [[vibe-design-tips-skills-ui-continuity-transitions|Vibe Design Tips 스킬 — 바이브 코딩 제품의 완성도를 올리는 디자인 팁 21개 (화면 전환은 진단부터)]] — 2026-11-20
 - [[knowledgeclaw-omnimodal-hypergraph-agentic-knowledge-engineering|KnowledgeClaw — 문서·이미지·영상이 섞인 사내 지식 베이스를 하이퍼그래프로 엮고 계속 최신으로 유지하는 에이전트 (논문·코드 공개)]] — 2026-11-20
+- [[ui-diff-pr-before-after-screenshot-skill|ui-diff — UI를 바꾼 PR에 수정 전·후 화면과 달라진 픽셀을 PR 댓글 하나로 보여 주는 에이전트 스킬 (MIT)]] — 2026-11-21
+- [[designinwords-ui-design-terms-97-ai-prompt|DesignInWords — UI 디자인 용어 97개를 전후 비교로 보고, AI에 붙여넣을 한국어 프롬프트를 조립하는 사이트]] — 2026-11-20
+- [[stark-dual-graph-agent-memory-episodes-insights|STARK — 사건(에피소드)과 행동 패턴(통찰)을 두 그래프로 따로 남기는 개인화 에이전트 메모리 (논문)]] — 2026-11-21
+- [[toss-design-skill-v2-unofficial-agent-skill|토스 디자인 스킬 v2 — toss.tech 디자인 아티클 143편의 판단 기준을 출처와 함께 담은 비공식 에이전트 스킬]] — 2026-11-23
+- [[free-design-reference-sites-15-landing-font-color-icon|디자인 참고 무료 사이트 15곳 — 랜딩 페이지 레퍼런스·폰트·색 조합·아이콘·목업]] — 2026-11-22
+- [[floorplan-claude-codex-codebase-plain-english-map|Floorplan — Claude Code·Codex가 코드베이스를 읽고 쉬운 말로 된 확대 가능한 앱 지도를 그려 주는 플러그인 (MIT)]] — 2026-11-23
+- [[ruben-hassid-full-claude-course-15-guides|Full Claude Course — 주말에 Claude를 처음부터 익히는 무료 가이드 15편 (Ruben Hassid)]] — 2026-11-21
+- [[official-mcp-reference-servers-5-claude-code|공식 MCP 레퍼런스 서버 5개 — sequential-thinking·memory·filesystem·fetch·git (설치 명령 포함)]] — 2026-11-23
+- [[claude-bughunter-security-skill-bundle-domain-packaging|Claude-BugHunter — 버그 바운티·외부 레드팀 업무를 83개 에이전트 스킬로 나눈 번들 (도메인 지식 패키징 사례, MIT)]] — 2026-11-23
+- [[microsoft-waza-agent-workflow-skill-eval-cli|Microsoft Waza — AI 에이전트 워크플로·스킬·커스텀 에이전트를 반복 가능한 시나리오로 평가하는 CLI (MIT)]] — 2026-11-23
+- [[open-slide-vgpu-agent-slide-framework-webgpu|open-slide × vgpu — 코딩 에이전트가 React로 쓰는 슬라이드 프레임워크에 WebGPU 실시간 3D 장면을 얹은 데모 (둘 다 MIT)]] — 2026-11-24
+- [[safe-anything-rust-vulnerability-scanner-agent-setup|safe-anything — 명령 하나로 코드 취약점·유출된 키·위험한 설정·AI 에이전트 권한까지 찾는 Rust 스캐너 (MIT)]] — 2026-11-23
+- [[genai4simpy-event-log-to-manufacturing-simulation-agent|GenAI4SimPy — 공장 이벤트 로그에서 실행 가능한 공정 시뮬레이션 모델을 자동으로 만드는 로컬 멀티 에이전트 (논문·코드 공개)]] — 2026-11-24
+- [[rederive-skill-re-derive-design-decisions-by-questions|rederive — AI가 짠 코드의 설계를 질문만으로 스스로 다시 떠올리게 하는 학습 스킬 (MIT)]] — 2026-11-24
+- [[mr-office-ai-office-suite-mcp-word-excel-ppt|MR Office — Word·Excel·PowerPoint·PDF를 브라우저에서 편집하는 오픈소스 AI 오피스, MCP로 Claude·Codex가 실제 Office 파일을 만들고 고친다 (AGPL-3.0)]] — 2026-11-24
+- [[claude-code-ultimate-guide-harness-engineering|Claude Code Ultimate Guide — 기초부터 프로덕션 운영까지: 하네스·컨텍스트 엔지니어링, Skill·Agent·MCP 선택 기준, AI FinOps (CC BY-SA 4.0)]] — 2026-11-24
+- [[ai-youtubers-3-jeff-su-liam-ottley-jack-roberts|AI 공부·수익화용 유튜버 3명 — Jeff Su·Liam Ottley·Jack Roberts]] — 2026-11-24
+- [[skill-creator-anthropic-official-skill-making-skill|skill-creator — 내 스킬을 대신 써 주는 Anthropic 공식 스킬 (평소 하던 일을 말로 설명하면 SKILL.md로 정리)]] — 2026-11-26
+- [[gpt-researcher-open-deep-research-agent|GPT Researcher — 웹과 내 로컬 문서를 함께 뒤져 출처 인용이 붙은 장문 리포트를 쓰는 오픈소스 심층 리서치 에이전트 (Apache-2.0)]] — 2026-11-26
+- [[mcp-vs-api-who-decides-which-call|MCP vs API — 어떤 호출을 할지 누가 정하나: 개발자가 미리 정하는 API, 모델이 실행 중에 고르는 MCP]] — 2026-11-26
+- [[pdfmathtranslate-bilingual-paper-pdf-translator|PDFMathTranslate — 수식·표·그림·목차를 그대로 살려 논문 PDF를 이중언어(원문+번역)로 바꿔 주는 오픈소스 (pdf2zh, AGPL-3.0)]] — 2026-11-26
+- [[ai-native-database-context-optimizer-postgresql-start|AI 시대의 데이터베이스 — 조회가 아니라 지식·경험·출처를 다루는 AI-Native DB와 Context Optimizer, PostgreSQL 위에서 시작하자]] — 2026-11-27
+- [[9-free-claude-skills-vibe-coding-design-look|바이브코딩 결과물이 덜 '기본값'처럼 보이게 하는 무료 Claude 스킬 9종 (모션·UI 스타일·SVG 아이콘·디자인 토큰·로고·PPT)]] — 2026-11-27
+- [[memo-memory-as-a-model-frozen-llm-no-rag|MeMo: Memory as a Model — 문서를 작은 Memory 모델에 학습시키고, 얼려 둔 LLM은 그 모델에 물어서 답하는 RAG 대안 (arXiv 2605.15156)]] — 2026-11-27
+- [[opengame-coding-agent-game-studio-templates-mcp|OpenGame — Claude Code·Codex 같은 코딩 에이전트를 게임 스튜디오로 바꿔 주는 오픈소스 (템플릿 25개, 에이전트 22종, MCP 도구 12개, Apache-2.0)]] — 2026-11-27
+- [[lightrag-knowledge-graph-vector-dual-retrieval-rag|LightRAG — 지식 그래프와 벡터를 함께 검색해 여러 문서에 걸친 질문에 답하는 RAG 서버 (EMNLP 2025, MIT)]] — 2026-11-29
+- [[multi-model-ai-acceptance-criteria-validation-requirements|AI가 쓴 요구사항 명세는 코드보다 더 철저히 검증해야 한다 — RAG + 여러 모델 교차 생성 + 사람 검토로 인수 기준을 만드는 프로토타입 (VeriFAI 2026)]] — 2026-11-30
+- [[rsrc-research-sources-cli-skill-x-reddit-hn-for-agents|rsrc (research-sources) — API 키 없이 AI 에이전트가 X·Reddit·Hacker News·YouTube 등 웹 검색이 놓치는 7개 사이트를 읽게 하는 CLI + 스킬 (MIT)]] — 2026-11-30
+- [[heelo-agent-native-primitives-mcp-last-mile|HEELO — 검증된 '에이전트 기본 부품'을 MCP로 끼워 넣어 실무 과제 46개 중 9개만 풀던 Claude·GPT를 39개·35개로 올린 하네스 엔지니어링 (arXiv 2611.07461)]] — 2026-11-30
+- [[visual-guide-to-agent-harnesses-pi-opencode-hermes-openclaw|A Visual Guide to Agent Harnesses — Pi·OpenCode·Hermes·OpenClaw가 같은 ReAct 루프 위에서 메모리와 도구 설계로 갈라지는 방식 (Maarten Grootendorst)]] — 2026-12-01
+- [[pickle-office-ai-assistants-shared-office-firebase|피클 사무실 — 피클(AI 비서 앱) 사용자들이 각자 비서를 한 사무실에 불러 일을 맡기고 대신 토론시키는 웹페이지, 내 구글 파이어베이스 무료 요금제에 비서가 직접 지어 준다 (MIT)]] — 2026-12-01
+- [[agent-harness-architecture-report-madi-upgrade|에이전트 하네스 아키텍처 보고서 — Pi·OpenCode·Hermes·OpenClaw의 설계를 부품별로 읽고 madi 업그레이드 후보를 뽑는다]] — 2026-12-01
+- [[ontology-neurosymbolic-guardrails-ai-agent-reliability-berkeley-talk|온톨로지로 AI 에이전트의 신뢰성을 높이는 법 — LLM(확률)과 온톨로지(논리 규칙)를 결합한 뉴로심볼릭 가드레일 (UC 버클리 Frank Coyle 강연 요약)]] — 2026-12-02
+- [[artifact-driven-development-4-patterns-claude-codex-gemini|아티팩트 주도 개발 — 4가지 패턴으로 Claude Code·Codex·Gemini를 같은 방식으로 쓰기]] — 2026-12-03
+- [[free-ai-photo-image-tools-5-posewear-snapotter-localai-swarmui-lora-scripts|무료 AI 사진·그림 도구 5개 — PoseWear·SnapOtter·LocalAI·SwarmUI·lora-scripts]] — 2026-12-03
+- [[sodam-o-brain-local-ai-memory-claude-code-codex|SoDam O-Brain — Claude Code·Codex 대화에서 결정을 자동 저장하는 완전 로컬 기억 도구]] — 2026-12-03
+- [[poteto-12-terms-learn-words-to-ask-ui-game-feel-concurrency|새로운 단어를 배워라 — 상상할 수 있는 것만 요구할 수 있다 (@poteto의 용어 12개)]] — 2026-12-03
+- [[wef-future-of-jobs-report-2027-core-skills-2032-natan-mohart|WEF 일자리의 미래 보고서 2027 — 2032년 핵심 역량 지도와 성장 1~10위 (Natan Mohart 인포그래픽)]] — 2026-12-03
+- [[utopia-bitemporal-ontology-knowledge-graph-rust-offline|Utopia — 시간성과 온톨로지를 바닥에 둔 오픈소스 지식 시스템 (Rust, 오프라인 배포, MCP)]] — 2026-12-04
+- [[lucian-uxui-prompt-480-ui-elements-copy-paste-agent-skill|Lucian UX/UI Prompt — 로그인·결제 없이 복사하는 UI 요소 480개와 에이전트 스킬 (MIT)]] — 2026-12-04
+- [[claude-plugins-20-guide-4-fields-mini-ai|클로드 플러그인 20가지 — 분야별 5개씩 고르는 목록 (@mini_ai_)]] — 2026-12-04
+- [[google-stitch-skills-16-design-to-react-remotion|google-labs-code/stitch-skills — 시안·기준서·React 변환·데모 영상을 잇는 구글 랩스 스킬 16개 (Apache-2.0)]] — 2026-12-04
