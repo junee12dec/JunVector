@@ -79,3 +79,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[utopia-bitemporal-ontology-knowledge-graph-rust-offline|Utopia — 시간성과 온톨로지를 바닥에 둔 오픈소스 지식 시스템 (Rust, 오프라인 배포, MCP)]] — 2026-12-04
 - [[lucian-uxui-prompt-480-ui-elements-copy-paste-agent-skill|Lucian UX/UI Prompt — 로그인·결제 없이 복사하는 UI 요소 480개와 에이전트 스킬 (MIT)]] — 2026-12-04
 - [[claude-plugins-20-guide-4-fields-mini-ai|클로드 플러그인 20가지 — 분야별 5개씩 고르는 목록 (@mini_ai_)]] — 2026-12-04
+- [[google-stitch-skills-16-design-to-react-remotion|google-labs-code/stitch-skills — 시안·기준서·React 변환·데모 영상을 잇는 구글 랩스 스킬 16개 (Apache-2.0)]] — 2026-12-04
