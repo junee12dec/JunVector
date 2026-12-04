@@ -77,3 +77,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[poteto-12-terms-learn-words-to-ask-ui-game-feel-concurrency|새로운 단어를 배워라 — 상상할 수 있는 것만 요구할 수 있다 (@poteto의 용어 12개)]] — 2026-12-03
 - [[wef-future-of-jobs-report-2027-core-skills-2032-natan-mohart|WEF 일자리의 미래 보고서 2027 — 2032년 핵심 역량 지도와 성장 1~10위 (Natan Mohart 인포그래픽)]] — 2026-12-03
 - [[utopia-bitemporal-ontology-knowledge-graph-rust-offline|Utopia — 시간성과 온톨로지를 바닥에 둔 오픈소스 지식 시스템 (Rust, 오프라인 배포, MCP)]] — 2026-12-04
+- [[lucian-uxui-prompt-480-ui-elements-copy-paste-agent-skill|Lucian UX/UI Prompt — 로그인·결제 없이 복사하는 UI 요소 480개와 에이전트 스킬 (MIT)]] — 2026-12-04
