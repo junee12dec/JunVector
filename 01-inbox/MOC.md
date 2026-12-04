@@ -78,3 +78,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[wef-future-of-jobs-report-2027-core-skills-2032-natan-mohart|WEF 일자리의 미래 보고서 2027 — 2032년 핵심 역량 지도와 성장 1~10위 (Natan Mohart 인포그래픽)]] — 2026-12-03
 - [[utopia-bitemporal-ontology-knowledge-graph-rust-offline|Utopia — 시간성과 온톨로지를 바닥에 둔 오픈소스 지식 시스템 (Rust, 오프라인 배포, MCP)]] — 2026-12-04
 - [[lucian-uxui-prompt-480-ui-elements-copy-paste-agent-skill|Lucian UX/UI Prompt — 로그인·결제 없이 복사하는 UI 요소 480개와 에이전트 스킬 (MIT)]] — 2026-12-04
+- [[claude-plugins-20-guide-4-fields-mini-ai|클로드 플러그인 20가지 — 분야별 5개씩 고르는 목록 (@mini_ai_)]] — 2026-12-04
