@@ -80,3 +80,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[lucian-uxui-prompt-480-ui-elements-copy-paste-agent-skill|Lucian UX/UI Prompt — 로그인·결제 없이 복사하는 UI 요소 480개와 에이전트 스킬 (MIT)]] — 2026-12-04
 - [[claude-plugins-20-guide-4-fields-mini-ai|클로드 플러그인 20가지 — 분야별 5개씩 고르는 목록 (@mini_ai_)]] — 2026-12-04
 - [[google-stitch-skills-16-design-to-react-remotion|google-labs-code/stitch-skills — 시안·기준서·React 변환·데모 영상을 잇는 구글 랩스 스킬 16개 (Apache-2.0)]] — 2026-12-04
+- [[ai-design-skills-top-10-github-640k-stars|GitHub 별 64만 개 넘는 AI 디자인 스킬 10개 — Hallmark·UI/UX Pro Max·Taste Skill 외]] — 2026-12-05
