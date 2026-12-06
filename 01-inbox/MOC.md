@@ -82,3 +82,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[google-stitch-skills-16-design-to-react-remotion|google-labs-code/stitch-skills — 시안·기준서·React 변환·데모 영상을 잇는 구글 랩스 스킬 16개 (Apache-2.0)]] — 2026-12-04
 - [[ai-design-skills-top-10-github-640k-stars|GitHub 별 64만 개 넘는 AI 디자인 스킬 10개 — Hallmark·UI/UX Pro Max·Taste Skill 외]] — 2026-12-05
 - [[contents-harness-codex-card-news-automation-aside-figma|콘텐츠 자동화 하네스 — Codex × Aside × Figma로 조사부터 카드뉴스 제작·검수까지 (contents-harness-codex)]] — 2026-12-05
+- [[granite-docling-v2-2b-doclang-pdf-parsing-rag|Granite Docling V2 2B — 페이지 이미지를 DocLang(구조화 마크업)으로 바꾸는 IBM 문서 파싱 모델 (Apache-2.0)]] — 2026-12-06
