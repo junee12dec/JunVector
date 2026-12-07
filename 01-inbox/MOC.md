@@ -85,3 +85,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[granite-docling-v2-2b-doclang-pdf-parsing-rag|Granite Docling V2 2B — 페이지 이미지를 DocLang(구조화 마크업)으로 바꾸는 IBM 문서 파싱 모델 (Apache-2.0)]] — 2026-12-06
 - [[agentic-geometric-perception-coding-agent-writes-inference-program|Agentic Geometric Perception — 코딩 에이전트가 샘플마다 추론 프로그램을 직접 짜서 3D 기하 과제를 푼다 (arXiv 2612.06322)]] — 2026-12-06
 - [[meta-astryx-open-source-design-system-react19-cli-mcp-agents|Meta Astryx — 8년·13,000개 앱에서 쓴 디자인 시스템을 MIT로 공개, 사람과 AI 에이전트가 같은 규칙을 본다]] — 2026-12-07
+- [[atheros-ml-concepts-for-ai-engineers-2027-interactive-math-cheatsheet|Atheros — AI 엔지니어를 위한 ML 수학 개념 인터랙티브 치트시트 (2027)]] — 2026-12-07
