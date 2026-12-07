@@ -86,3 +86,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[agentic-geometric-perception-coding-agent-writes-inference-program|Agentic Geometric Perception — 코딩 에이전트가 샘플마다 추론 프로그램을 직접 짜서 3D 기하 과제를 푼다 (arXiv 2612.06322)]] — 2026-12-06
 - [[meta-astryx-open-source-design-system-react19-cli-mcp-agents|Meta Astryx — 8년·13,000개 앱에서 쓴 디자인 시스템을 MIT로 공개, 사람과 AI 에이전트가 같은 규칙을 본다]] — 2026-12-07
 - [[atheros-ml-concepts-for-ai-engineers-2027-interactive-math-cheatsheet|Atheros — AI 엔지니어를 위한 ML 수학 개념 인터랙티브 치트시트 (2027)]] — 2026-12-07
+- [[toddler-english-youtube-best7-real-face-mouth-shape-coreallandcleo|13년 차 언어 교사 엄마가 고른 유아 영어 유튜브 BEST 7 — 진짜 사람 얼굴·또렷한 입모양 기준]] — 2026-12-07
