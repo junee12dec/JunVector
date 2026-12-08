@@ -93,3 +93,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[ai-ui-slop-removal-skills-7-unslop-impeccable-taste-emil-dashboard|AI로 만든 UI 티부터 빼주는 스킬 7개 — unslop·Impeccable·taste-skill·frontend-design·web-design-guidelines·emil-design-eng·dashboard-design]] — 2026-12-08
 - [[gangjoon-data-visualization-1000-types-analysis-giveaway|데이터 시각화 1,000종 분석본 (@gangjoon__) — 유형·표현방식·은유 패턴·AI 활용 방법론, 공유는 댓글·DM 신청]] — 2026-12-08
 - [[web-ui-color-tools-4-realtime-colors-happy-hues-color-hunt-huemint|웹 UI 색 고를 때 쓰는 무료 도구 4곳 — Realtime Colors·Happy Hues·Color Hunt·Huemint]] — 2026-12-08
+- [[agent-study-order-5-free-github-repos-6-steps-copy-paste-prompts|에이전트 공부 순서 — 무료 깃허브 레포 5개로 6단계 (입문 강의→예제 앱→MCP 서버→공식 스킬→직접 만들기) + 복붙 프롬프트]] — 2026-12-08
