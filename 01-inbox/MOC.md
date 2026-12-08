@@ -89,3 +89,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[toddler-english-youtube-best7-real-face-mouth-shape-coreallandcleo|13년 차 언어 교사 엄마가 고른 유아 영어 유튜브 BEST 7 — 진짜 사람 얼굴·또렷한 입모양 기준]] — 2026-12-07
 - [[sqlite-raw-log-search-beats-mem0-dolphinbench-agent-memory|SQLite 원본 로그 검색이 Mem0보다 낫다? — DolphinBench 에이전트 메모리 벤치 (85.7%·$4.73 vs 70.7%·$96.21)]] — 2026-12-07
 - [[github-weekly-top10-2026-12-05-orca-superpowers-diagram-design-autoclip|이번 주 깃허브 TOP10 (2026-12-05 주간) — 1위 Orca, 2위 superpowers, 3위 diagram-design + 신인 forma]] — 2026-12-08
+- [[maroxixi-workflow-diagram-v03-rust-portal-agents-relay-hub|@maroxixi의 작업 흐름도 v03 — 러스트로 옮긴 마로포탈 중심 멀티 에이전트·멀티 모델 작업대 구조]] — 2026-12-08
