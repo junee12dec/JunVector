@@ -95,3 +95,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[web-ui-color-tools-4-realtime-colors-happy-hues-color-hunt-huemint|웹 UI 색 고를 때 쓰는 무료 도구 4곳 — Realtime Colors·Happy Hues·Color Hunt·Huemint]] — 2026-12-08
 - [[agent-study-order-5-free-github-repos-6-steps-copy-paste-prompts|에이전트 공부 순서 — 무료 깃허브 레포 5개로 6단계 (입문 강의→예제 앱→MCP 서버→공식 스킬→직접 만들기) + 복붙 프롬프트]] — 2026-12-08
 - [[ai-diagram-names-8-flowchart-mindmap-swimlane-gantt-matrix-fishbone-treemap-sankey|AI에 시킬 정리 그림 이름 8가지 — 플로차트·마인드맵·스윔레인·간트·2×2 매트릭스·피시본·트리맵·생키 (츄즈잇 릴스)]] — 2026-12-08
+- [[systomic-oxlint-stylelint-design-system-lint-rules-for-ai-agents|systomic — 디자인 시스템을 문서가 아닌 린트 규칙으로 고정하는 Oxlint·Stylelint 플러그인 (v0.4.0, MIT)]] — 2026-12-08
