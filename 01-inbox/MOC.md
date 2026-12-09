@@ -98,3 +98,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[systomic-oxlint-stylelint-design-system-lint-rules-for-ai-agents|systomic — 디자인 시스템을 문서가 아닌 린트 규칙으로 고정하는 Oxlint·Stylelint 플러그인 (v0.4.0, MIT)]] — 2026-12-08
 - [[claude-code-design-setup-5-emil-impeccable-taste-figma-mcp-playwright-mcp|AI 티 안 나는 웹사이트 만들기 — 클로드 세팅 5가지 (Emil Kowalski 스킬·Impeccable·Taste·Figma MCP·Playwright MCP)]] — 2026-12-08
 - [[antigravity-essential-5-context-mode-rtk-demolab-google-flow-cli-agent-reach|안티그래비티 필수 세팅 5가지 — 컨텍스트모드·RTK·DemoLab·구글플로우 CLI·에이전트리치]] — 2026-12-09
+- [[claude-code-github-repos-25-vibe-itji-superpowers-serena-ccusage-opcode|Claude Code 활용도를 높이는 GitHub 저장소 25개 — 스킬·자동화·에이전트·품질·작업 환경 5분류]] — 2026-12-09
