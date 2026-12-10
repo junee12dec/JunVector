@@ -101,3 +101,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[claude-code-github-repos-25-vibe-itji-superpowers-serena-ccusage-opcode|Claude Code 활용도를 높이는 GitHub 저장소 25개 — 스킬·자동화·에이전트·품질·작업 환경 5분류]] — 2026-12-09
 - [[claude-video-sound-effects-3-free-tools-openverse-mmaudio-earshot|클로드 영상에 효과음 입히는 무료 도구 3개 — 오픈버스·엠엠오디오·이어샷]] — 2026-12-09
 - [[master-souls-10-master-skills-rams-tufte-mckinsey-jobs-verifiers|Master Souls — 거장 10명의 원칙을 스킬로 묶은 오픈소스 (디터 람스·터프티·맥킨지·잡스 외, MIT)]] — 2026-12-09
+- [[liquid-glass-ui-open-source-docs-onemorethink|리퀴드 글래스 UI 무료 오픈소스 — liquidglass.onemorethink.dev 문서 사이트 (본문 미확인)]] — 2026-12-10
