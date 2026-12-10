@@ -102,3 +102,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[claude-video-sound-effects-3-free-tools-openverse-mmaudio-earshot|클로드 영상에 효과음 입히는 무료 도구 3개 — 오픈버스·엠엠오디오·이어샷]] — 2026-12-09
 - [[master-souls-10-master-skills-rams-tufte-mckinsey-jobs-verifiers|Master Souls — 거장 10명의 원칙을 스킬로 묶은 오픈소스 (디터 람스·터프티·맥킨지·잡스 외, MIT)]] — 2026-12-09
 - [[liquid-glass-ui-open-source-docs-onemorethink|리퀴드 글래스 UI 무료 오픈소스 — liquidglass.onemorethink.dev 문서 사이트 (본문 미확인)]] — 2026-12-10
+- [[muse-memory-design-3-layer-context-management-second-brain-agents-md-split|Muse는 왜 기억을 안 까먹을까 — 3층 기억 구조와 세컨드 브레인에 옮기는 법 (CONTEXT.md·AGENTS.md 분리)]] — 2026-12-10
