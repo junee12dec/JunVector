@@ -104,3 +104,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[liquid-glass-ui-open-source-docs-onemorethink|리퀴드 글래스 UI 무료 오픈소스 — liquidglass.onemorethink.dev 문서 사이트 (본문 미확인)]] — 2026-12-10
 - [[muse-memory-design-3-layer-context-management-second-brain-agents-md-split|Muse는 왜 기억을 안 까먹을까 — 3층 기억 구조와 세컨드 브레인에 옮기는 법 (CONTEXT.md·AGENTS.md 분리)]] — 2026-12-10
 - [[ai-web-design-sites-8-supahero-3dicons-scrolltide-footer-navbar-cta|AI로 웹 만들 때 저장해둘 디자인 사이트 8곳 — 히어로·3D 아이콘·스크롤 프롬프트·리퀴드 글래스·푸터·내비·CTA]] — 2026-12-10
+- [[free-open-source-10-replace-subscriptions-dify-openwebui-supabase-coolify|월 구독료 앱을 대체하는 무료 오픈소스 10개 — Dify·Open WebUI·Langflow·Browser Use·Supabase·Stirling PDF·OpenHands·Crawl4AI·Coolify·Maxun]] — 2026-11-25
