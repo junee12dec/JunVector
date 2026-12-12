@@ -107,3 +107,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[free-open-source-10-replace-subscriptions-dify-openwebui-supabase-coolify|월 구독료 앱을 대체하는 무료 오픈소스 10개 — Dify·Open WebUI·Langflow·Browser Use·Supabase·Stirling PDF·OpenHands·Crawl4AI·Coolify·Maxun]] — 2026-11-25
 - [[ai-prompt-vocabulary-digest-rebut-instead-of-summarize-book-kl|AI에게 써 줘·정리해 줘만 말하고 있다면 — 어휘를 바꾸면 답이 바뀐다 (다이제스트하라·논파하라)]] — 2026-12-10
 - [[docs-sdk-liorael-human-docs-and-agent-markdown-llms-txt-one-build|Docs SDK — 한 번 빌드로 사람용 웹 문서와 에이전트용 마크다운·llms.txt·manifest.json을 같이 내는 문서 툴킷 (MIT)]] — 2026-12-11
+- [[ondra-multi-agent-desktop-app-one-chat-intro-film-motion-graphic|Ondra — 채팅 하나로 작업을 쪼개 병렬로 돌리는 에이전트 데스크톱 앱과 그 소개 모션그래픽 (MIT)]] — 2026-12-12
