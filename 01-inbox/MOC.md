@@ -111,3 +111,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[claude-site-ai-look-fix-5-free-tools-astryx-hallmark-21st-hairline-unslop|클로드로 만든 사이트 AI 티 빼는 무료 도구 5개와 쓰는 순서 — Astryx·Hallmark·21st MCP·Hairline·Unslop]] — 2026-12-12
 - [[autorag-agent-dazzi-local-first-agentic-rag-hackathon-review|AutoRAG 2.0 / Dazzi — 내 컴퓨터의 파일·메일·카톡을 로컬에서 색인해 근거와 함께 답하는 에이전트형 RAG (해커톤 후기, Apache-2.0)]] — 2026-12-13
 - [[ai-agent-animation-open-source-13-remotion-motion-canvas-manim-lottie-konva|AI 에이전트용 애니메이션 오픈소스 13개 — Remotion·Motion Canvas·Manim·Lottie·Konva]] — 2026-12-15
+- [[motion-design-agent-skills-8-emil-video-use-manim-codex-skills|모션 디자인 에이전트 스킬 8개 — Emil Skills·Video Use·Manim Skill 등]] — 2026-12-16
