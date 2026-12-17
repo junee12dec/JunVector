@@ -114,3 +114,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[motion-design-agent-skills-8-emil-video-use-manim-codex-skills|모션 디자인 에이전트 스킬 8개 — Emil Skills·Video Use·Manim Skill 등]] — 2026-12-16
 - [[presenton-open-source-ai-presentation-generator-pptx-docker-mcp|Presenton — 프롬프트·문서로 슬라이드를 만들고 편집 가능한 PPTX로 내보내는 오픈소스 AI 프레젠테이션 생성기]] — 2026-12-17
 - [[motion-open-source-4-gsap-react-bits-paper-shaders-shadergradient|모션 오픈소스 4개 — GSAP·React Bits·Paper Shaders·ShaderGradient]] — 2026-12-17
+- [[arxivisual-ai-paper-to-manim-animation-narration|arXivisual — arXiv 논문 링크를 Manim 애니메이션과 음성 해설로 바꿔 보는 서비스]] — 2026-12-17
