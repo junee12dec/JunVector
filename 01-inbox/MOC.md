@@ -112,3 +112,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[autorag-agent-dazzi-local-first-agentic-rag-hackathon-review|AutoRAG 2.0 / Dazzi — 내 컴퓨터의 파일·메일·카톡을 로컬에서 색인해 근거와 함께 답하는 에이전트형 RAG (해커톤 후기, Apache-2.0)]] — 2026-12-13
 - [[ai-agent-animation-open-source-13-remotion-motion-canvas-manim-lottie-konva|AI 에이전트용 애니메이션 오픈소스 13개 — Remotion·Motion Canvas·Manim·Lottie·Konva]] — 2026-12-15
 - [[motion-design-agent-skills-8-emil-video-use-manim-codex-skills|모션 디자인 에이전트 스킬 8개 — Emil Skills·Video Use·Manim Skill 등]] — 2026-12-16
+- [[presenton-open-source-ai-presentation-generator-pptx-docker-mcp|Presenton — 프롬프트·문서로 슬라이드를 만들고 편집 가능한 PPTX로 내보내는 오픈소스 AI 프레젠테이션 생성기]] — 2026-12-17
