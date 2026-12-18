@@ -115,3 +115,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[presenton-open-source-ai-presentation-generator-pptx-docker-mcp|Presenton — 프롬프트·문서로 슬라이드를 만들고 편집 가능한 PPTX로 내보내는 오픈소스 AI 프레젠테이션 생성기]] — 2026-12-17
 - [[motion-open-source-4-gsap-react-bits-paper-shaders-shadergradient|모션 오픈소스 4개 — GSAP·React Bits·Paper Shaders·ShaderGradient]] — 2026-12-17
 - [[arxivisual-ai-paper-to-manim-animation-narration|arXivisual — arXiv 논문 링크를 Manim 애니메이션과 음성 해설로 바꿔 보는 서비스]] — 2026-12-17
+- [[cinetic-v3-motion-design-skill-claude-code-codex-leonxlnx|Cinetic v3 — 코딩 에이전트가 브리프로 모션 그래픽 영상과 수정 가능한 소스코드를 만드는 MIT 스킬 (Leonxlnx)]] — 2026-12-18
