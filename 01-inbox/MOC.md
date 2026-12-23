@@ -118,3 +118,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[cinetic-v3-motion-design-skill-claude-code-codex-leonxlnx|Cinetic v3 — 코딩 에이전트가 브리프로 모션 그래픽 영상과 수정 가능한 소스코드를 만드는 MIT 스킬 (Leonxlnx)]] — 2026-12-18
 - [[homelab-diagram-network-diagram-editor-mcp-docker|homelab-diagram — 스위치 포트·VLAN·Proxmox를 아는 홈랩 네트워크 구성도 편집기 (MCP·Docker, MIT)]] — 2026-12-18
 - [[llm-learning-resources-6-for-designers-karpathy-illustrated-transformer-pair|디자이너를 위한 LLM 학습 자료 6개 — Karpathy·Illustrated Transformer·OpenAI Cookbook·Anthropic 에이전트·Google PAIR·Hugging Face]] — 2026-12-23
+- [[pinterest-mcp-agent-reference-search-download-no-login|Pinterest MCP — 에이전트가 핀터레스트를 검색·열람하고 원본까지 받는 MCP 서버 (로그인·API 키 없음)]] — 2026-12-23
