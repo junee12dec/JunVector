@@ -81,3 +81,41 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[claude-plugins-20-guide-4-fields-mini-ai|클로드 플러그인 20가지 — 분야별 5개씩 고르는 목록 (@mini_ai_)]] — 2026-12-04
 - [[google-stitch-skills-16-design-to-react-remotion|google-labs-code/stitch-skills — 시안·기준서·React 변환·데모 영상을 잇는 구글 랩스 스킬 16개 (Apache-2.0)]] — 2026-12-04
 - [[ai-design-skills-top-10-github-640k-stars|GitHub 별 64만 개 넘는 AI 디자인 스킬 10개 — Hallmark·UI/UX Pro Max·Taste Skill 외]] — 2026-12-05
+- [[contents-harness-codex-card-news-automation-aside-figma|콘텐츠 자동화 하네스 — Codex × Aside × Figma로 조사부터 카드뉴스 제작·검수까지 (contents-harness-codex)]] — 2026-12-05
+- [[granite-docling-v2-2b-doclang-pdf-parsing-rag|Granite Docling V2 2B — 페이지 이미지를 DocLang(구조화 마크업)으로 바꾸는 IBM 문서 파싱 모델 (Apache-2.0)]] — 2026-12-06
+- [[agentic-geometric-perception-coding-agent-writes-inference-program|Agentic Geometric Perception — 코딩 에이전트가 샘플마다 추론 프로그램을 직접 짜서 3D 기하 과제를 푼다 (arXiv 2612.06322)]] — 2026-12-06
+- [[meta-astryx-open-source-design-system-react19-cli-mcp-agents|Meta Astryx — 8년·13,000개 앱에서 쓴 디자인 시스템을 MIT로 공개, 사람과 AI 에이전트가 같은 규칙을 본다]] — 2026-12-07
+- [[atheros-ml-concepts-for-ai-engineers-2027-interactive-math-cheatsheet|Atheros — AI 엔지니어를 위한 ML 수학 개념 인터랙티브 치트시트 (2027)]] — 2026-12-07
+- [[toddler-english-youtube-best7-real-face-mouth-shape-coreallandcleo|13년 차 언어 교사 엄마가 고른 유아 영어 유튜브 BEST 7 — 진짜 사람 얼굴·또렷한 입모양 기준]] — 2026-12-07
+- [[sqlite-raw-log-search-beats-mem0-dolphinbench-agent-memory|SQLite 원본 로그 검색이 Mem0보다 낫다? — DolphinBench 에이전트 메모리 벤치 (85.7%·$4.73 vs 70.7%·$96.21)]] — 2026-12-07
+- [[github-weekly-top10-2026-12-05-orca-superpowers-diagram-design-autoclip|이번 주 깃허브 TOP10 (2026-12-05 주간) — 1위 Orca, 2위 superpowers, 3위 diagram-design + 신인 forma]] — 2026-12-08
+- [[maroxixi-workflow-diagram-v03-rust-portal-agents-relay-hub|@maroxixi의 작업 흐름도 v03 — 러스트로 옮긴 마로포탈 중심 멀티 에이전트·멀티 모델 작업대 구조]] — 2026-12-08
+- [[ai-ui-slop-removal-skills-7-unslop-impeccable-taste-emil-dashboard|AI로 만든 UI 티부터 빼주는 스킬 7개 — unslop·Impeccable·taste-skill·frontend-design·web-design-guidelines·emil-design-eng·dashboard-design]] — 2026-12-08
+- [[gangjoon-data-visualization-1000-types-analysis-giveaway|데이터 시각화 1,000종 분석본 (@gangjoon__) — 유형·표현방식·은유 패턴·AI 활용 방법론, 공유는 댓글·DM 신청]] — 2026-12-08
+- [[web-ui-color-tools-4-realtime-colors-happy-hues-color-hunt-huemint|웹 UI 색 고를 때 쓰는 무료 도구 4곳 — Realtime Colors·Happy Hues·Color Hunt·Huemint]] — 2026-12-08
+- [[agent-study-order-5-free-github-repos-6-steps-copy-paste-prompts|에이전트 공부 순서 — 무료 깃허브 레포 5개로 6단계 (입문 강의→예제 앱→MCP 서버→공식 스킬→직접 만들기) + 복붙 프롬프트]] — 2026-12-08
+- [[ai-diagram-names-8-flowchart-mindmap-swimlane-gantt-matrix-fishbone-treemap-sankey|AI에 시킬 정리 그림 이름 8가지 — 플로차트·마인드맵·스윔레인·간트·2×2 매트릭스·피시본·트리맵·생키 (츄즈잇 릴스)]] — 2026-12-08
+- [[systomic-oxlint-stylelint-design-system-lint-rules-for-ai-agents|systomic — 디자인 시스템을 문서가 아닌 린트 규칙으로 고정하는 Oxlint·Stylelint 플러그인 (v0.4.0, MIT)]] — 2026-12-08
+- [[claude-code-design-setup-5-emil-impeccable-taste-figma-mcp-playwright-mcp|AI 티 안 나는 웹사이트 만들기 — 클로드 세팅 5가지 (Emil Kowalski 스킬·Impeccable·Taste·Figma MCP·Playwright MCP)]] — 2026-12-08
+- [[antigravity-essential-5-context-mode-rtk-demolab-google-flow-cli-agent-reach|안티그래비티 필수 세팅 5가지 — 컨텍스트모드·RTK·DemoLab·구글플로우 CLI·에이전트리치]] — 2026-12-09
+- [[claude-code-github-repos-25-vibe-itji-superpowers-serena-ccusage-opcode|Claude Code 활용도를 높이는 GitHub 저장소 25개 — 스킬·자동화·에이전트·품질·작업 환경 5분류]] — 2026-12-09
+- [[claude-video-sound-effects-3-free-tools-openverse-mmaudio-earshot|클로드 영상에 효과음 입히는 무료 도구 3개 — 오픈버스·엠엠오디오·이어샷]] — 2026-12-09
+- [[master-souls-10-master-skills-rams-tufte-mckinsey-jobs-verifiers|Master Souls — 거장 10명의 원칙을 스킬로 묶은 오픈소스 (디터 람스·터프티·맥킨지·잡스 외, MIT)]] — 2026-12-09
+- [[liquid-glass-ui-open-source-docs-onemorethink|리퀴드 글래스 UI 무료 오픈소스 — liquidglass.onemorethink.dev 문서 사이트 (본문 미확인)]] — 2026-12-10
+- [[muse-memory-design-3-layer-context-management-second-brain-agents-md-split|Muse는 왜 기억을 안 까먹을까 — 3층 기억 구조와 세컨드 브레인에 옮기는 법 (CONTEXT.md·AGENTS.md 분리)]] — 2026-12-10
+- [[ai-web-design-sites-8-supahero-3dicons-scrolltide-footer-navbar-cta|AI로 웹 만들 때 저장해둘 디자인 사이트 8곳 — 히어로·3D 아이콘·스크롤 프롬프트·리퀴드 글래스·푸터·내비·CTA]] — 2026-12-10
+- [[free-open-source-10-replace-subscriptions-dify-openwebui-supabase-coolify|월 구독료 앱을 대체하는 무료 오픈소스 10개 — Dify·Open WebUI·Langflow·Browser Use·Supabase·Stirling PDF·OpenHands·Crawl4AI·Coolify·Maxun]] — 2026-11-25
+- [[ai-prompt-vocabulary-digest-rebut-instead-of-summarize-book-kl|AI에게 써 줘·정리해 줘만 말하고 있다면 — 어휘를 바꾸면 답이 바뀐다 (다이제스트하라·논파하라)]] — 2026-12-10
+- [[docs-sdk-liorael-human-docs-and-agent-markdown-llms-txt-one-build|Docs SDK — 한 번 빌드로 사람용 웹 문서와 에이전트용 마크다운·llms.txt·manifest.json을 같이 내는 문서 툴킷 (MIT)]] — 2026-12-11
+- [[ondra-multi-agent-desktop-app-one-chat-intro-film-motion-graphic|Ondra — 채팅 하나로 작업을 쪼개 병렬로 돌리는 에이전트 데스크톱 앱과 그 소개 모션그래픽 (MIT)]] — 2026-12-12
+- [[claude-site-ai-look-fix-5-free-tools-astryx-hallmark-21st-hairline-unslop|클로드로 만든 사이트 AI 티 빼는 무료 도구 5개와 쓰는 순서 — Astryx·Hallmark·21st MCP·Hairline·Unslop]] — 2026-12-12
+- [[autorag-agent-dazzi-local-first-agentic-rag-hackathon-review|AutoRAG 2.0 / Dazzi — 내 컴퓨터의 파일·메일·카톡을 로컬에서 색인해 근거와 함께 답하는 에이전트형 RAG (해커톤 후기, Apache-2.0)]] — 2026-12-13
+- [[ai-agent-animation-open-source-13-remotion-motion-canvas-manim-lottie-konva|AI 에이전트용 애니메이션 오픈소스 13개 — Remotion·Motion Canvas·Manim·Lottie·Konva]] — 2026-12-15
+- [[motion-design-agent-skills-8-emil-video-use-manim-codex-skills|모션 디자인 에이전트 스킬 8개 — Emil Skills·Video Use·Manim Skill 등]] — 2026-12-16
+- [[presenton-open-source-ai-presentation-generator-pptx-docker-mcp|Presenton — 프롬프트·문서로 슬라이드를 만들고 편집 가능한 PPTX로 내보내는 오픈소스 AI 프레젠테이션 생성기]] — 2026-12-17
+- [[motion-open-source-4-gsap-react-bits-paper-shaders-shadergradient|모션 오픈소스 4개 — GSAP·React Bits·Paper Shaders·ShaderGradient]] — 2026-12-17
+- [[arxivisual-ai-paper-to-manim-animation-narration|arXivisual — arXiv 논문 링크를 Manim 애니메이션과 음성 해설로 바꿔 보는 서비스]] — 2026-12-17
+- [[cinetic-v3-motion-design-skill-claude-code-codex-leonxlnx|Cinetic v3 — 코딩 에이전트가 브리프로 모션 그래픽 영상과 수정 가능한 소스코드를 만드는 MIT 스킬 (Leonxlnx)]] — 2026-12-18
+- [[homelab-diagram-network-diagram-editor-mcp-docker|homelab-diagram — 스위치 포트·VLAN·Proxmox를 아는 홈랩 네트워크 구성도 편집기 (MCP·Docker, MIT)]] — 2026-12-18
+- [[llm-learning-resources-6-for-designers-karpathy-illustrated-transformer-pair|디자이너를 위한 LLM 학습 자료 6개 — Karpathy·Illustrated Transformer·OpenAI Cookbook·Anthropic 에이전트·Google PAIR·Hugging Face]] — 2026-12-23
+- [[pinterest-mcp-agent-reference-search-download-no-login|Pinterest MCP — 에이전트가 핀터레스트를 검색·열람하고 원본까지 받는 MCP 서버 (로그인·API 키 없음)]] — 2026-12-23
