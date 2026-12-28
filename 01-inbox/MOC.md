@@ -119,3 +119,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[homelab-diagram-network-diagram-editor-mcp-docker|homelab-diagram — 스위치 포트·VLAN·Proxmox를 아는 홈랩 네트워크 구성도 편집기 (MCP·Docker, MIT)]] — 2026-12-18
 - [[llm-learning-resources-6-for-designers-karpathy-illustrated-transformer-pair|디자이너를 위한 LLM 학습 자료 6개 — Karpathy·Illustrated Transformer·OpenAI Cookbook·Anthropic 에이전트·Google PAIR·Hugging Face]] — 2026-12-23
 - [[pinterest-mcp-agent-reference-search-download-no-login|Pinterest MCP — 에이전트가 핀터레스트를 검색·열람하고 원본까지 받는 MCP 서버 (로그인·API 키 없음)]] — 2026-12-23
+- [[elon-musk-get-rich-with-ai-2027-first-principles-5-doors-guide|일론 머스크가 말하는 2027년 AI로 부자 되는 법 — 제1원리 사고와 '5개의 문' 가이드 (카드뉴스 10장)]] — 2026-12-28
