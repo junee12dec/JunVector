@@ -121,3 +121,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[pinterest-mcp-agent-reference-search-download-no-login|Pinterest MCP — 에이전트가 핀터레스트를 검색·열람하고 원본까지 받는 MCP 서버 (로그인·API 키 없음)]] — 2026-12-23
 - [[elon-musk-get-rich-with-ai-2027-first-principles-5-doors-guide|일론 머스크가 말하는 2027년 AI로 부자 되는 법 — 제1원리 사고와 '5개의 문' 가이드 (카드뉴스 10장)]] — 2026-12-28
 - [[higgsfield-skills-9-open-source-product-photo-brandkit-thumbnail-websites|Higgsfield 공식 스킬 9개 (MIT) — 제품 사진·브랜드킷·썸네일·광고 영상·웹사이트를 에이전트가 만드는 작업 구조]] — 2026-12-29
+- [[doclayout-mm-rag-bench-document-rag-parsing-retrieval-generation-benchmark|DocLayout-MM-RAG Bench — 문서 RAG를 파싱·검색·생성으로 나눠 평가하는 벤치마크 (arXiv 2612.38955)]] — 2026-12-28
