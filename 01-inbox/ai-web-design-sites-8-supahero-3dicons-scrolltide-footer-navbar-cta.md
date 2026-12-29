@@ -36,3 +36,17 @@ source: "https://www.threads.com/share/BApUpedYqo"
 - supahero는 [[interactive-ui-trend-references]]에, Refero 스타일은 [[refero-styles-design-md-2000-products-library]]에 이미 있다. 나머지 6곳(3dicons, scrolltide, glass.samasante, footer.design, navbar.gallery, cta.gallery)은 볼트에 없었다
 - 같은 종류의 사이트 목록: [[free-design-reference-sites-15-landing-font-color-icon]]
 - 리퀴드 글래스: [[liquid-glass-ui-open-source-docs-onemorethink]]
+
+## 추가: @eroon_design의 5곳 (Threads, 2026-12-29)
+
+같은 종류의 목록이 다른 글에서 또 나왔다. 출처: [Threads @eroon_design](https://www.threads.com/@eroon_design/post/Dhg6er0j5vH). 글의 핵심은 "AI로 디자인하면 촌스러운 건 레퍼런스를 안 줘서"이고, "고급스럽게 해줘" 대신 **"이 사이트 보고 이 구조로 해줘"**라고 시키라는 팁이다.
+
+| 사이트 | 글의 설명 | 위 목록과 |
+|--------|-----------|-----------|
+| jiro.build | 디자인 프롬프트 2000개 이상, 랜딩페이지 소스코드 포함 | 새로 나옴 |
+| humanmade.site | 디자이너가 골라둔 랜딩페이지 모음 | 새로 나옴 |
+| footer.design | 푸터만 모아둔 곳 | 5번과 같음 |
+| cta.gallery | CTA 버튼 레퍼런스 | 8번과 같음 |
+| header.design | 헤더 레퍼런스와 AI 프롬프트 | 새로 나옴 |
+
+- 사이트 5곳은 열어 보지 않았다. 설명은 글의 문구다. 첨부 영상은 첫 화면 한 장(랜딩페이지 12개 격자)만 읽었고 내용은 읽지 못했다.
