@@ -127,3 +127,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[full-stack-gtm-engineer-guide-2027-six-layers-90-days-faiz-sayyad|풀스택 GTM 엔지니어 되는 법 (2027 가이드, 14장) — 6개 층 스택·시그널·아웃바운드·CRM·에이전트·90일 계획]] — 2026-12-30
 - [[ultimate-full-stack-framework-for-ai-coding-agents-bun-postgres-solidjs|Ultimate — AI 코딩 에이전트가 코드를 쓰는 앱을 위한 풀스택 프레임워크 (Bun·Postgres·SolidJS, MIT)]] — 2026-12-29
 - [[crsi-sim-harness-optimization-self-improvement-memory-continual-recursive|CRSI와 SIM — 모델·데이터가 바뀌어도 하네스 개선 경험을 이어 가는 자기 개선 메모리 (arXiv 2611.18856)]] — 2026-12-30
+- [[github-ai-agent-skills-6-dec30-sprite-forge-drawio-trading-minigame-gamedev-microcopy|오늘의 GitHub AI 에이전트 스킬 6선 (12/30) — Sprite Forge·drawio-skill·트레이딩 스킬·미니게임 퍼블리셔·gamedev·better-microcopy]] — 2026-12-30
