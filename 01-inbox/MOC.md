@@ -126,3 +126,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[firecrawl-blood-fcb-local-scraper-rewrite-11x-faster-experiment|firecrawl-blood (fcb) — Firecrawl Local을 Blood 언어로 다시 쓴 실험 스크레이퍼, 저장된 HTML 기준 Rust 버전보다 11배 빠름]] — 2026-12-31
 - [[full-stack-gtm-engineer-guide-2027-six-layers-90-days-faiz-sayyad|풀스택 GTM 엔지니어 되는 법 (2027 가이드, 14장) — 6개 층 스택·시그널·아웃바운드·CRM·에이전트·90일 계획]] — 2026-12-30
 - [[ultimate-full-stack-framework-for-ai-coding-agents-bun-postgres-solidjs|Ultimate — AI 코딩 에이전트가 코드를 쓰는 앱을 위한 풀스택 프레임워크 (Bun·Postgres·SolidJS, MIT)]] — 2026-12-29
+- [[crsi-sim-harness-optimization-self-improvement-memory-continual-recursive|CRSI와 SIM — 모델·데이터가 바뀌어도 하네스 개선 경험을 이어 가는 자기 개선 메모리 (arXiv 2611.18856)]] — 2026-12-30
