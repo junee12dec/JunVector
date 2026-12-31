@@ -123,3 +123,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[higgsfield-skills-9-open-source-product-photo-brandkit-thumbnail-websites|Higgsfield 공식 스킬 9개 (MIT) — 제품 사진·브랜드킷·썸네일·광고 영상·웹사이트를 에이전트가 만드는 작업 구조]] — 2026-12-29
 - [[doclayout-mm-rag-bench-document-rag-parsing-retrieval-generation-benchmark|DocLayout-MM-RAG Bench — 문서 RAG를 파싱·검색·생성으로 나눠 평가하는 벤치마크 (arXiv 2612.38955)]] — 2026-12-28
 - [[llm-architecture-gallery-raschka-152-models-diagrams-compare|LLM Architecture Gallery (Sebastian Raschka) — 모델 152개의 구조도와 요약 카드를 한곳에서 비교]] — 2026-12-29
+- [[firecrawl-blood-fcb-local-scraper-rewrite-11x-faster-experiment|firecrawl-blood (fcb) — Firecrawl Local을 Blood 언어로 다시 쓴 실험 스크레이퍼, 저장된 HTML 기준 Rust 버전보다 11배 빠름]] — 2026-12-31
