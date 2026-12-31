@@ -124,3 +124,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[doclayout-mm-rag-bench-document-rag-parsing-retrieval-generation-benchmark|DocLayout-MM-RAG Bench — 문서 RAG를 파싱·검색·생성으로 나눠 평가하는 벤치마크 (arXiv 2612.38955)]] — 2026-12-28
 - [[llm-architecture-gallery-raschka-152-models-diagrams-compare|LLM Architecture Gallery (Sebastian Raschka) — 모델 152개의 구조도와 요약 카드를 한곳에서 비교]] — 2026-12-29
 - [[firecrawl-blood-fcb-local-scraper-rewrite-11x-faster-experiment|firecrawl-blood (fcb) — Firecrawl Local을 Blood 언어로 다시 쓴 실험 스크레이퍼, 저장된 HTML 기준 Rust 버전보다 11배 빠름]] — 2026-12-31
+- [[full-stack-gtm-engineer-guide-2027-six-layers-90-days-faiz-sayyad|풀스택 GTM 엔지니어 되는 법 (2027 가이드, 14장) — 6개 층 스택·시그널·아웃바운드·CRM·에이전트·90일 계획]] — 2026-12-30
