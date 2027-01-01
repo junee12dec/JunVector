@@ -129,3 +129,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[crsi-sim-harness-optimization-self-improvement-memory-continual-recursive|CRSI와 SIM — 모델·데이터가 바뀌어도 하네스 개선 경험을 이어 가는 자기 개선 메모리 (arXiv 2611.18856)]] — 2026-12-30
 - [[github-ai-agent-skills-6-dec30-sprite-forge-drawio-trading-minigame-gamedev-microcopy|오늘의 GitHub AI 에이전트 스킬 6선 (12/30) — Sprite Forge·drawio-skill·트레이딩 스킬·미니게임 퍼블리셔·gamedev·better-microcopy]] — 2026-12-30
 - [[bleed-free-open-source-browser-design-tool-figma-fig-psd-ai-agent|Bleed — 가입 없이 브라우저에서 여는 오픈소스 디자인 툴 (.fig·.psd 열기, AI 에이전트 공동 편집)]] — 2026-12-31
+- [[product-engineering-39-agent-skills-6-packs-decide-review-ship-phuryn|Product Engineering — 결정부터 출시·운영까지 맡기는 에이전트 스킬 39개 6팩 (phuryn, MIT)]] — 2027-01-01
