@@ -132,3 +132,4 @@ description: "미분류 노트 목차. 모든 새 노트의 기본 저장 위치
 - [[product-engineering-39-agent-skills-6-packs-decide-review-ship-phuryn|Product Engineering — 결정부터 출시·운영까지 맡기는 에이전트 스킬 39개 6팩 (phuryn, MIT)]] — 2027-01-01
 - [[claude-skill-reads-7-ux-design-books-ux-superplanning-instagram|나 대신 클로드에게 UX디자인 책 7권을 읽히는 스킬 (@ux_superplanning, Instagram)]] — 2026-12-31
 - [[ai-agent-factory-8-same-line-judge-approve-gregisenberg-qjc|같은 구조로 만드는 AI 에이전트 공장 8가지 — 에이전트 3개 + 심사관 + 내 승인 (@gregisenberg 원문, @qjc.ai 번역)]] — 2026-12-31
+- [[muse-design-cheat-30-github-ui-reference-repos-enki-brand|Muse 디자인 치트키 — 촌스러운 결과를 막는 GitHub UI 레퍼런스 30개 (@enki.brand)]] — 2026-12-27
