@@ -63,3 +63,6 @@ description: "디자인 시스템, UI/UX, 타이포그래피, AI 디자인 도�
 - [[koboyo-handdrawn-diagram-canvas-icons|Koboyo — 손그림 스타일 무한 캔버스 다이어그램 도구 + 9만 개 SVG 아이콘 무료 제공]] — 2026-08-05
 - [[kubai-icons-animated-2600-claude-skill|kubai-icons — 호버 애니메이션 아이콘 2,600개 + 같은 그림체로 새 아이콘 그려주는 Claude Code 스킬]] — 2026-11-11
 - [[skillry-opus-55-viral-videos-389-prompts|skillry.dev/ai-videos — Opus 5.5로 만든 바이럴 영상 389개 + 프롬프트 모음]] — 2026-09-29
+- [[bleed-free-open-source-browser-design-tool-figma-fig-psd-ai-agent|Bleed — 가입 없이 브라우저에서 여는 오픈소스 디자인 툴 (.fig·.psd 열기, AI 에이전트 공동 편집)]] — 2026-12-31
+- [[muse-design-cheat-30-github-ui-reference-repos-enki-brand|Muse 디자인 치트키 — 촌스러운 결과를 막는 GitHub UI 레퍼런스 30개 (@enki.brand)]] — 2026-12-27
+- [[pinterest-mcp-agent-reference-search-download-no-login|Pinterest MCP — 에이전트가 핀터레스트를 검색·열람하고 원본까지 받는 MCP 서버 (로그인·API 키 없음)]] — 2026-12-23

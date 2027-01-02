@@ -68,3 +68,4 @@ description: "AI 도구, 에이전트, 자동화 관련 자료 목차."
 - [[pageindex-reasoning-rag-no-vectordb|PageIndex — 벡터DB·청킹 없이 동작하는 Reasoning 기반 RAG 오픈소스]] — 2026-07-21
 - [[rea-ai-reverse-engineering-code-restore|REA — AI 에이전트가 완성된 앱을 역공학으로 원본 수준 코드로 복원하는 오픈소스]] — 2026-10-11
 - [[xerj-local-ai-search-engine-agent-token-saving|xerj — 단일 바이너리 AI 로컬 검색 엔진 (에이전트 토큰 2.7~5배 절감)]] — 2026-10-17
+- [[firecrawl-blood-fcb-local-scraper-rewrite-11x-faster-experiment|firecrawl-blood (fcb) — Firecrawl Local을 Blood 언어로 다시 쓴 실험 스크레이퍼, 저장된 HTML 기준 Rust 버전보다 11배 빠름]] — 2026-12-31

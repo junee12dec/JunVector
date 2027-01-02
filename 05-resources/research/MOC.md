@@ -20,3 +20,6 @@ description: "논문 작업, 연구 도구, 학술 워크플로우 관련 자료
 - [[rl-environment-llm-agents-e-t-h-v-s-c-framework|LLM 에이전트 RL 환경 공식 — E={T,H,V,S,C} 프레임워크]] — 2026-05-27
 - [[repo2rlenv-github-to-rl-training-env|Repo2RLEnv — GitHub 레포를 코딩 AI 강화학습 환경으로 자동 변환 (HuggingFace)]] — 2026-06-17
 - [[paperswithcode-huggingface-opensource-fastapi-mcp|Papers with Code 오픈소스 공개 — AI 논문·SOTA 리더보드 추적 플랫폼 전체 코드]] — 2026-10-27
+- [[crsi-sim-harness-optimization-self-improvement-memory-continual-recursive|CRSI와 SIM — 모델·데이터가 바뀌어도 하네스 개선 경험을 이어 가는 자기 개선 메모리 (arXiv 2611.18856)]] — 2026-12-30
+- [[doclayout-mm-rag-bench-document-rag-parsing-retrieval-generation-benchmark|DocLayout-MM-RAG Bench — 문서 RAG를 파싱·검색·생성으로 나눠 평가하는 벤치마크 (arXiv 2612.38955)]] — 2026-12-28
+- [[llm-architecture-gallery-raschka-152-models-diagrams-compare|LLM Architecture Gallery (Sebastian Raschka) — 모델 152개의 구조도와 요약 카드를 한곳에서 비교]] — 2026-12-29

@@ -31,3 +31,4 @@ description: "AI 에이전트 프레임워크, 메모리, 설계 패턴 관련 �
 - [[loopx-stateful-control-plane-long-running-agent|LoopX — 장기 실행 AI 에이전트 팀을 위한 상태 커널 오픈소스]] — 2026-08-08
 - [[prime-agent-rlm-continual-harness-deep|Prime Agent 기술 심화 — RLM + Continual Harness로 ARC-AGI-3 인간 전문가 돌파]] — 2026-08-08
 - [[yc-qm-multi-agent-harness-startup|YC QM — 스타트업 전체를 에이전트로 돌리는 멀티 에이전트 하네스 오픈소스]] — 2026-07-26
+- [[ai-agent-factory-8-same-line-judge-approve-gregisenberg-qjc|같은 구조로 만드는 AI 에이전트 공장 8가지 — 에이전트 3개 + 심사관 + 내 승인 (@gregisenberg 원문, @qjc.ai 번역)]] — 2026-12-31

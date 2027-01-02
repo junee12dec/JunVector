@@ -26,6 +26,10 @@ description: "Claude Code·AI 에이전트용 스킬, 플러그인, 자동화 �
 - [[clean-architecture-skills-nathankim|clean-architecture-skills — 로버트 마틴 클린 아키텍처 + 켄트 백 리팩토링 Claude Code 스킬]] — 2026-07-25
 - [[david-ondrej-agent-skills|David Ondrej의 Agent Skills — AI 에이전트 워크플로우 스킬 오픈소스 모음]] — 2026-07-05
 - [[kami-ai-agent-typesetting-skill-pdf-pptx|Kami — 에이전트가 만드는 문서의 조판을 맡는 스킬 (PDF·PNG·PPTX 출력)]] — 2026-11-05
+- [[claude-skill-reads-7-ux-design-books-ux-superplanning-instagram|나 대신 클로드에게 UX디자인 책 7권을 읽히는 스킬 (@ux_superplanning, Instagram)]] — 2026-12-31
+- [[github-ai-agent-skills-6-dec30-sprite-forge-drawio-trading-minigame-gamedev-microcopy|오늘의 GitHub AI 에이전트 스킬 6선 (12/30) — Sprite Forge·drawio-skill·트레이딩 스킬·미니게임 퍼블리셔·gamedev·better-microcopy]] — 2026-12-30
+- [[higgsfield-skills-9-open-source-product-photo-brandkit-thumbnail-websites|Higgsfield 공식 스킬 9개 (MIT) — 제품 사진·브랜드킷·썸네일·광고 영상·웹사이트를 에이전트가 만드는 작업 구조]] — 2026-12-29
+- [[product-engineering-39-agent-skills-6-packs-decide-review-ship-phuryn|Product Engineering — 결정부터 출시·운영까지 맡기는 에이전트 스킬 39개 6팩 (phuryn, MIT)]] — 2027-01-01
 
 ## PM 스킬
 

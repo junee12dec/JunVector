@@ -36,3 +36,4 @@ description: "강의, 튜토리얼, 학습 자료 목차."
 - [[learn-coding-by-games-10-sites|게임으로 코딩 배우는 사이트 10선 — Kubernetes·Git·Python·보안까지]] — 2026-07-23
 - [[ml-system-design-case-studies-300-top-companies|ML 시스템 디자인 케이스 스터디 300+ — 탑 기업 실제 사례 무료 큐레이션]] — 2026-08-08
 - [[stanford-cs329a-lecture5-planning-agent-review|스탠포드 CS329A 5강 — 자기 개선 AI 에이전트의 Planning 구조 후기]] — 2026-08-08
+- [[llm-learning-resources-6-for-designers-karpathy-illustrated-transformer-pair|디자이너를 위한 LLM 학습 자료 6개 — Karpathy·Illustrated Transformer·OpenAI Cookbook·Anthropic 에이전트·Google PAIR·Hugging Face]] — 2026-12-23

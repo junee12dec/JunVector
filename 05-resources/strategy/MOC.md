@@ -18,3 +18,4 @@ description: "AI 전략 설계, 워크플로우 기획, 의사결정 프레임�
 - [[10-github-repos-passive-income-ai|자동으로 수익을 만드는 GitHub 레포 10선 — 트레이딩·광고·SEO·AI 도구]] — 2026-07-21
 - [[ajd-ax-builder-organization-250-cases|아정당 AX 빌더 조직 구축 참고자료 250건 — 국내외 24개 회사 전환 사례 큐레이션]] — 2026-10-20
 - [[toss-dataops-ai-skill-tacit-knowledge|토스 DataOps — 담당자 머릿속 맥락을 AI 스킬로 꺼내 팀 전체가 쓰게 만든 이야기]] — 2026-10-24
+- [[full-stack-gtm-engineer-guide-2027-six-layers-90-days-faiz-sayyad|풀스택 GTM 엔지니어 되는 법 (2027 가이드, 14장) — 6개 층 스택·시그널·아웃바운드·CRM·에이전트·90일 계획]] — 2026-12-30

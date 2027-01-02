@@ -19,3 +19,5 @@ description: "생산성 도구, 워크플로우, 유틸리티 관련 자료 목�
 - [[html-anything-ai-poster-card-news-generator|html-anything — 글·표를 붙여넣으면 AI가 카드뉴스·포스터·발표자료로 변환해주는 오픈소스]] — 2026-09-15
 - [[prompt-resources-and-customization-tips|AI 프롬프트 리소스 4선 + 남의 프롬프트 내 걸로 만드는 3가지 관점]] — 2026-08-03
 - [[prompts-chat-open-source-prompt-library|prompts.chat — 전 세계 사용자가 공유하는 오픈소스 Prompt Library]] — 2026-09-11
+- [[ai-builders-10-powerful-prompts-vibeitji-lauren-tan-tobi-lutke-karpathy-andreessen|AI 빌더들이 실제로 쓴다는 강력한 프롬프트 10선 중 5개 (@vibe.itji)]] — 2027-01-02
+- [[elon-musk-get-rich-with-ai-2027-first-principles-5-doors-guide|일론 머스크가 말하는 2027년 AI로 부자 되는 법 — 제1원리 사고와 '5개의 문' 가이드 (카드뉴스 10장)]] — 2026-12-28

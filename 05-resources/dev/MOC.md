@@ -45,3 +45,4 @@ description: "개발 도구, no-code, vibe-coding 관련 자료 목차."
 - [[n8n-self-hosted-ai-starter-kit|n8n Self-Hosted AI Starter Kit — n8n·Ollama·Qdrant·Postgres로 로컬 AI 워크플로우 환경 구축]] — 2026-08-08
 - [[pr-lens-architecture-diagram-code-review|PR Lens — PR 코드 변경을 아키텍처 다이어그램·데이터 흐름 애니메이션으로 자동 시각화]] — 2026-09-08
 - [[semiotic-react-dataviz-mcp|Semiotic — MCP 서버 내장 React 데이터 시각화 오픈소스 (실시간·네트워크 그래프·대시보드)]] — 2026-09-07
+- [[ultimate-full-stack-framework-for-ai-coding-agents-bun-postgres-solidjs|Ultimate — AI 코딩 에이전트가 코드를 쓰는 앱을 위한 풀스택 프레임워크 (Bun·Postgres·SolidJS, MIT)]] — 2026-12-29
